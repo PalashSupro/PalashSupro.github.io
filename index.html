@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Palash Kundu — Computer Science & Engineering student at AIUB, interested in software, networking and web development.">
+  <title>Palash Kundu | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg"></canvas>
+  <div class="progress" id="progress"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#home">PK<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="navMenu">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="nav-cta">Contact <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR OPPORTUNITIES</p>
+        <h1>Hi, I'm <span>Palash Kundu.</span><br>Building things with technology.</h1>
+        <p class="typing" id="typing"></p>
+        <p class="hero-description">Computer Science and Engineering student with a strong interest in software, networking and web development. Eager to combine creativity with technical knowledge.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-ghost" href="#contact">Get in touch</a>
+        </div>
+        <div class="quick-facts">
+          <div><strong>CSE</strong><span>AIUB</span></div>
+          <div><strong>Python</strong><span>Project work</span></div>
+          <div><strong>Curious</strong><span>Always learning</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="profile-card">
+          <div class="profile-top"><span>PERSONAL PROFILE</span><span class="card-dots">•••</span></div>
+          <div class="avatar">PK<img src="photo.jpg" alt="Palash Kundu" onerror="this.remove()"></div>
+          <h2>Palash Kundu</h2>
+          <p>Computer Science Student</p>
+          <div class="profile-divider"></div>
+          <div class="profile-bottom"><span>Based in Dhaka, Bangladesh</span><span class="sparkle">✳</span></div>
+        </div>
+        <div class="floating-tag tag-code"><span>⌘</span> Problem solver</div>
+        <div class="floating-tag tag-build"><span>✦</span> Always building</div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>A little about <span>who I am.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead reveal">I enjoy learning how technology works and turning ideas into practical projects.</p>
+        <div class="about-detail reveal d1">
+          <p>I'm studying Computer Science and Engineering at American International University-Bangladesh (AIUB), majoring in Information System. I'm skilled in project planning and basic technical tools, and I like improving through hands-on work.</p>
+          <p>I'm a self-motivated, quick learner with creative thinking, a strong interest in media and animation, and I enjoy working in a team.</p>
+          <div class="tag-row strengths">
+            <span>Self-motivated</span><span>Quick learner</span><span>Creative thinking</span><span>Teamwork</span><span>Good communication</span><span>Media & Animation</span>
+          </div>
+          <a class="text-link" href="#contact">Let's connect <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="education">
+      <div class="section-heading reveal"><p class="eyebrow">02 / EDUCATION</p><h2>My academic <span>journey.</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card edu-card edu-wide reveal">
+          <p class="edu-year">EXPECTED GRADUATION: 2026</p>
+          <h3>B.Sc. in Computer Science & Engineering</h3>
+          <p>American International University-Bangladesh (AIUB)<br>Major: Information System · Completed 11 Semesters</p>
+        </article>
+        <article class="skill-card edu-card reveal d1">
+          <p class="edu-year">PASSING YEAR: 2021</p>
+          <h3>Higher Secondary School Certificate</h3>
+          <p>Madaripur Govt. College, Madaripur</p>
+          <p class="grade">GPA 5.00 / 5.00</p>
+        </article>
+        <article class="skill-card edu-card reveal d2">
+          <p class="edu-year">PASSING YEAR: 2019</p>
+          <h3>Secondary School Certificate</h3>
+          <p>United Islamia Govt. High School, Madaripur</p>
+          <p class="grade">GPA 4.33 / 5.00</p>
+        </article>
+        <article class="skill-card edu-card reveal d3">
+          <p class="edu-year">LANGUAGES</p>
+          <h3>Bangla · English</h3>
+          <p>Comfortable communicating in both languages.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">03 / TOOLKIT</p><h2>Skills I'm <span>working with.</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="skill-icon">Py</div><h3>Python</h3><p>Programming fundamentals and project development.</p></article>
+        <article class="skill-card reveal d1"><div class="skill-icon">⌘</div><h3>HTML & CSS</h3><p>Building and styling responsive web pages.</p></article>
+        <article class="skill-card reveal d2"><div class="skill-icon">DB</div><h3>PHP & MySQL</h3><p>Database-driven web applications.</p></article>
+        <article class="skill-card reveal"><div class="skill-icon">C#</div><h3>C++, C# & Java</h3><p>Basic programming in multiple languages.</p></article>
+        <article class="skill-card reveal d1"><div class="skill-icon">◎</div><h3>Computer Vision</h3><p>Exploring OpenCV and MediaPipe.</p></article>
+        <article class="skill-card reveal d2"><div class="skill-icon">▤</div><h3>Microsoft Office</h3><p>Word, Excel and PowerPoint presentations.</p></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">04 / SELECTED WORK</p><h2>Projects that turn ideas <span>into reality.</span></h2></div>
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-art game-art"><div class="game-sun"></div><div class="game-ground"></div><div class="game-character">▶</div><div class="game-obstacle"></div><span class="art-label">01 — PYTHON / PYGAME</span></div>
+          <div class="project-info"><div><p class="project-type">ACADEMIC PROJECT</p><h3>Gesture Control Game</h3></div><p>A Python endless runner game that uses a webcam and hand tracking to control player movement, with keyboard controls as a backup.</p><div class="tag-row"><span>Python</span><span>Pygame</span><span>OpenCV</span><span>MediaPipe</span></div><div class="project-links"><a class="text-link" href="https://github.com/PalashSupro/GestureRunner" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></div>
+        </article>
+        <article class="project-card reveal d1">
+          <div class="project-art research-art"><div class="research-circle">HMS<br><span>+</span><br>DB</div><span class="art-label">02 — WEB / DATABASE</span></div>
+          <div class="project-info"><div><p class="project-type">ACADEMIC PROJECT</p><h3>Hospital Management System</h3></div><p>A web-based system for managing hospital information, built with a database-driven backend.</p><div class="tag-row"><span>HTML</span><span>CSS</span><span>PHP</span><span>MySQL</span></div><div class="project-links"><a class="text-link" href="https://github.com/PalashSupro/Hospital-Management-System" target="_blank" rel="noreferrer">View on GitHub ↗</a></div></div>
+        </article>
+      </div>
+      <p class="section-note">I also design academic presentations using PowerPoint. More projects coming soon.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <p class="eyebrow">05 / CONTACT</p>
+        <h2>Have a project or opportunity in mind?</h2>
+        <p>I'm open to connecting, learning, and discussing ideas. Feel free to reach out.</p>
+        <a class="button button-primary" href="mailto:palashsupro@gmail.com">Email me <span>↗</span></a>
+        <div class="contact-list">
+          <a href="mailto:palashsupro@gmail.com">✉ palashsupro@gmail.com</a>
+          <a href="tel:+8801992387175">☎ +880 1992 387175</a>
+          <span>⌖ Kuril, Dhaka</span>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/PalashSupro" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#home">PK<span>.</span></a><p>Designed & built by Palash Kundu · <span id="year"></span></p><a href="#home">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
