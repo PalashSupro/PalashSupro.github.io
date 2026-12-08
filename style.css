@@ -65,3 +65,16 @@ h1 span { background: linear-gradient(90deg, var(--accent), var(--accent2), var(
 .contact-list { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin: 26px 0 6px; color: var(--muted); font-size: .88rem; }
 .contact-list a:hover { color: var(--accent2); }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } .reveal { opacity: 1; transform: none; } }
+
+/* Name reveal, bigger formal photo, gallery */
+.last { display: inline-block; opacity: 0; animation: lastIn .9s ease 1.6s forwards; }
+h1 .last { animation: lastIn .9s ease 1.6s forwards, shine 5s linear infinite; }
+@keyframes lastIn { from { opacity: 0; transform: translateY(22px) scale(.9); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
+.avatar { width: 210px; height: 240px; border-radius: 24px; }
+.avatar img { object-position: center 20%; }
+.gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.gallery figure { border-radius: 19px; overflow: hidden; border: 1px solid var(--line); aspect-ratio: 4 / 5; background: var(--panel); }
+.gallery img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease; }
+.gallery figure:hover img { transform: scale(1.08); }
+.gallery figure:hover { border-color: rgba(167,139,250,.5); }
+@media (max-width: 600px) { .gallery { grid-template-columns: 1fr; } }
